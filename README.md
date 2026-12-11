@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @nasyric
-- 👀 I’m interested in ... SQL/PYTHON
-- 🌱 I’m currently learning ...SQL/PYTHON
-- 💞️ I’m looking to collaborate on ...SQL
+- 👋 Hi, I’m @Brett
+- 👀 I’m interested in ... R and Stata, using the programs for economic research.
+- 🌱 I’m currently learning ... R
+- 💞️ I’m looking to collaborate on ...R
 - 📫 How to reach me ...bretthlebechuk@gmail.com
 
 <!---
